@@ -1,0 +1,17 @@
+{
+  "name": "splitapp-frontend",
+  "version": "1.0.0",
+  "description": "SplitApp Lit JS frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "lit": "^3.2.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
